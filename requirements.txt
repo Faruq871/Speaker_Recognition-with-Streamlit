@@ -1,0 +1,8 @@
+streamlit>=1.35
+numpy>=1.26,<2.0
+pandas>=2.1
+librosa>=0.10.2
+soundfile>=0.12
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
